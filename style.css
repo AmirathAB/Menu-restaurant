@@ -1,0 +1,109 @@
+body {
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+    background-color: #f4f7f6;
+}
+
+#controls {
+    margin-bottom: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#controls button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#hideConsumptionBtn { background-color: #ffc107; } /* Jaune */
+#changeMenuBtn { background-color: #007bff; color: white; } /* Bleu */
+#resetMenuBtn { background-color: #dc3545; color: white; } /* Rouge */
+
+.day-menu {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.day-menu h3 {
+    margin-top: 0;
+    color: #34495e;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 5px;
+}
+
+.dish-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px dotted #eee;
+}
+
+.dish-item:last-child {
+    border-bottom: none;
+}
+
+.delete-dish-btn {
+    background: none;
+    border: 1px solid #999;
+    color: #999;
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8em;
+    margin-left: 10px;
+}
+
+.delete-dish-btn:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+#addDishForm {
+    background-color: #e6f0ff; /* Bleu très clair */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #b3d9ff;
+}
+
+#addDishForm h2 {
+    font-size: 1.2em;
+    color: #007bff;
+    margin-top: 0;
+}
+
+#addDishForm select,
+#addDishForm input[type="text"],
+#addDishForm button {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+#addDishBtn {
+    background-color: #3498db; /* Bleu */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#addDishBtn:hover {
+    background-color: #2980b9;
+}
+
+/* Assurez-vous que les éléments de contrôle s'alignent bien */
+#addDishForm {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

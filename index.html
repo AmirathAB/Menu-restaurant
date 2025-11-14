@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de la Semaine Dynamique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Menu de la Semaine 🗓️</h1>
+
+    <div id="controls">
+        <button id="hideConsumptionBtn">Faire disparaître les menus "Consommation"</button>
+        <button id="changeMenuBtn">Changer tout le Menu</button>
+        <button id="resetMenuBtn">Supprimer Tout le Menu</button>
+    </div>
+
+    <div id="addDishForm">
+        <h2>Ajouter un Plat au Menu</h2>
+        <select id="daySelect">
+            <option value="">Sélectionnez un jour</option>
+            <option value="Lundi">Lundi</option>
+            <option value="Mardi">Mardi</option>
+            <option value="Mercredi">Mercredi</option>
+            <option value="Jeudi">Jeudi</option>
+            <option value="Vendredi">Vendredi</option>
+        </select>
+        <input type="text" id="dishInput" placeholder="Nom du nouveau plat" required>
+        <button id="addDishBtn">Ajouter le plat</button>
+    </div>
+    <div id="menuContainer">
+        </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script> 
+
+</body>
+</html>
